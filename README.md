@@ -55,12 +55,11 @@ Tienda web completa para una tienda de celulares ficticia, hecha con **React + V
 ## 📈 Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=milorojas927-rgb&show_icons=true&theme=tokyonight&hide_border=true&locale=es&count_private=true" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=milorojas927-rgb&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=milorojas927-rgb&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
+  <img width="495" src="https://github-readme-stats.vercel.app/api?username=milorojas927-rgb&show_icons=true&theme=tokyonight&hide_border=true&locale=es&card_width=495&hide=contribs&custom_title=Mis%20estad%C3%ADsticas%20en%20GitHub" alt="Estadísticas de GitHub" />
+  <br />
+  <img width="495" src="https://github-readme-stats.vercel.app/api/top-langs/?username=milorojas927-rgb&layout=compact&theme=tokyonight&hide_border=true&locale=es&card_width=495" alt="Lenguajes más usados" />
+  <br />
+  <img width="495" src="https://streak-stats.demolab.com/?user=milorojas927-rgb&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
 </p>
 
 ## 📫 Contacto
